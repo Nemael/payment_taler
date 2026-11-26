@@ -24,7 +24,7 @@ The module is also available on the Odoo Apps store (https://apps.odoo.com/apps/
 
 A complete documentation for this module is available here: https://taler-odoo-payment-system.readthedocs.io/en/
 
-A French version of the documentation is also available here. https://taler-odoo-payment-system.readthedocs.io/en/
+A French version of the documentation is also available here. https://taler-odoo-payment-system.readthedocs.io/fr/
 
 Contributions and translations are welcome! A detailed explanation on how to contribute or translate is available here: https://taler-odoo-payment-system.readthedocs.io/en/latest/project/how-to-contribute.html
 
